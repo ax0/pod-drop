@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>POD Drop</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=0">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <hgroup>
+      <div class="left_header">
+        🐶🪙 POD Drop ⛲🐸
+      </div>
+      <div class="right_header">
+        <span class="dark-mode-switch" id="darkModeSwitch">☀️</span>
+        &ensp;
+        <form id="connectWallet">
+          <input id="connectWalletStatus" type="submit" value="⚡ Connect wallet">
+        </form>
+      </div>
+    </hgroup>
+    <hr>
+    <div class="content">
+      <div id="iframeContainer">
+      </div>
+      <div class="content">
+        <div>
+          <p id="podPreview">Loading POD content...</p>
+        </div>
+        <form id="claimPOD">
+          <div class="centred">
+            <div>
+              <p>
+                <label for="podFolder">Folder:</label>
+                <input type="text" id="podFolder" name="podFolder">
+              </p>
+            </div>
+            <input id="claimPODButton" type="submit" value="Claim POD" disabled>
+          </div>
+      </div>
+      </form>
+      <script src="index.js" type="module"></script>
+    </div>
+  </body>
+</html>

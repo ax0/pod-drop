@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "cache": "deno cache src/index.ts bundle.ts",
+    "dev": "deno run --watch --allow-all main.ts",
+    "bundle": "deno run --allow-read --allow-write --allow-env --allow-net --allow-run bundle.ts"
+  },
+  "vendor": true,
+  "imports": {
+    "@esbuild-plugins/node-globals-polyfill": "npm:@esbuild-plugins/node-globals-polyfill@^0.2.3",
+    "@esbuild-plugins/node-modules-polyfill": "npm:@esbuild-plugins/node-modules-polyfill@^0.2.2",
+    "@pcd/pod": "npm:@pcd/pod@^0.2.0",
+    "@pcd/pod-pcd": "npm:@pcd/pod-pcd@^0.2.0",
+    "@pcd/zupass-client": "npm:@pcd/zupass-client@^0.0.2"
+  }
+}
